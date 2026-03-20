@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AccessBank</string>
+    <string name="app_description">Accessible mobile banking for everyone</string>
+
+    <!-- Voice commands -->
+    <string name="voice_prompt">Speak your command</string>
+    <string name="voice_listening">Listening…</string>
+    <string name="voice_error_no_match">Could not understand. Please try again.</string>
+    <string name="voice_error_network">Network error. Check your connection.</string>
+    <string name="voice_error_permission">Microphone permission required.</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_high_contrast">High contrast</string>
+    <string name="accessibility_text_size">Text size</string>
+    <string name="accessibility_reduce_motion">Reduce motion</string>
+    <string name="accessibility_one_tap">One-tap confirm</string>
+    <string name="accessibility_large_targets">Large tap targets</string>
+    <string name="accessibility_screen_reader">Screen reader</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_accessibility">Accessibility</string>
+    <string name="nav_transactions">History</string>
+    <string name="nav_bills">Bills</string>
+</resources>

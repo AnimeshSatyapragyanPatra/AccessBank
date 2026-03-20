@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#FF0D1526</color>
+    <color name="blue_primary">#FF4F9BFF</color>
+    <color name="green_accent">#FF4ADE80</color>
+    <color name="red_accent">#FFFF6B6B</color>
+    <color name="text_primary">#FFE8EEFF</color>
+    <color name="text_secondary">#FF6B7DB3</color>
+    <color name="surface">#FF1A2540</color>
+</resources>
